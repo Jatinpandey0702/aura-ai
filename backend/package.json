@@ -1,0 +1,12 @@
+{
+  "name": "aura-ai-backend",
+  "version": "1.0.0",
+  "description": "Aura AI serverless Lambda handler and local test server",
+  "main": "lambda/index.js",
+  "scripts": {
+    "start": "node local-server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
